@@ -1,0 +1,40 @@
+# Data & DB
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Models (trop lourds pour git)
+models/
+
+# Logs
+logs/
+*.log
+
+# Reports générés
+reports/
+
+# Config avec secrets (tokens Telegram, etc.)
+config/settings.yaml
+config/config.local.yaml
+
+# CatBoost temp
+catboost_info/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Claude
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
